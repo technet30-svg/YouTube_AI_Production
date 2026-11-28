@@ -1,0 +1,13 @@
+# BLENDirector Template
+# Reusable Scene Templates for Instant Videos
+
+## Setup
+1. Open Blender 5.2
+2. Load this file (.blend)
+3. Configure your CFG settings in the Python script
+4. Render video
+
+## Usage
+- Edit `render_video.py` to change scene parameters
+- Adjust camera angle, lighting, object position
+- Render: F9 or Ctrl+F12
